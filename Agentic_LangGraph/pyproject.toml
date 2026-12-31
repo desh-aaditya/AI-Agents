@@ -1,0 +1,23 @@
+[project]
+name = "agentic-langgraph"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "desh_aaditya", email = "desh.aaditya165@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "ipython>=9.18.1",
+    "langchain>=1.5.0",
+    "langgraph>=1.2.20",
+    "langsmith>=0.14.17",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+agentic-langgraph = "agentic_langgraph:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
