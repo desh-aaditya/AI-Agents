@@ -6,6 +6,33 @@ resolution-markers = [
     "python_full_version < '3.14'",
 ]
 
+[manifest]
+members = [
+    "agentic-langgraph",
+    "ai-agents",
+]
+
+[[package]]
+name = "agentic-langgraph"
+version = "0.1.0"
+source = { editable = "Agentic_LangGraph" }
+dependencies = [
+    { name = "ipython" },
+    { name = "langchain" },
+    { name = "langgraph" },
+    { name = "langsmith" },
+    { name = "python-dotenv" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "ipython", specifier = ">=9.18.1" },
+    { name = "langchain", specifier = ">=1.5.0" },
+    { name = "langgraph", specifier = ">=1.2.20" },
+    { name = "langsmith", specifier = ">=0.14.17" },
+    { name = "python-dotenv", specifier = ">=1.2.4" },
+]
+
 [[package]]
 name = "ai-agents"
 version = "0.1.0"
